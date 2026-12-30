@@ -10,6 +10,7 @@ import numpy as np
 
 app = flask.Flask(__name__)
 areas = {
+    "head": (0, 0, 32, 0, 8, 8, 8),
     "torso": (16, 16, 16, 32, 8, 12, 4),
     "left_arm": (32, 48, 48, 48, 4, 12, 4),
     "left_arm_slim": (32, 48, 48, 48, 3, 12, 4),
