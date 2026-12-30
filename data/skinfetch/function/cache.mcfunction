@@ -1,0 +1,2 @@
+$data modify storage skinfetch:data cache."$(uuid)".slim set from storage skinfetch:tmp response.response.slim
+$data modify storage skinfetch:data cache."$(uuid)"."$(part)" set from storage skinfetch:tmp response.response.data
