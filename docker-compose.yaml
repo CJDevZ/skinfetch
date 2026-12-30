@@ -1,0 +1,5 @@
+services:
+  web:
+    image: ghcr.io/cjdevz/skinfetch:master
+    ports:
+      - "5000:5000"
