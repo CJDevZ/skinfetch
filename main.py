@@ -30,7 +30,7 @@ def fetch():
     part = data['part']
     textures = json.loads(base64.b64decode(data['textures']))
     player = textures["profileId"]
-    slim = textures["textures"]["SKIN"]["metadata"]["model"] == 'slim'
+    slim = textures["textures"]["SKIN"].get("metadata", {}).get("model", "wide") == 'slim'
     x, y, x1, y1, sx, sy, sz = areas[part + "_slim" if slim and part in ("left_arm", "right_arm") else part]
 
     url = f"https://mineskin.eu/skin/{player}"
